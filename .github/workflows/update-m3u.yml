@@ -4,7 +4,7 @@ on:
   schedule:
     # UTC 04:18 和 12:18
     # 对应北京时间 12:18 和 20:18
-    - cron: '59 4,12 * * *'
+    - cron: '10 5,12 * * *'
   workflow_dispatch:
 
 jobs:
