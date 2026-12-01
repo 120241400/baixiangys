@@ -14,7 +14,7 @@ SOURCES = [
     {
         # 第二个 PHP：输出 TXT，解析后生成 M3U
         "url": "http://www.wangqing.vip/zhuiju/",
-        "output": "dianshizhibo/dianshiji.m3u",
+        "output": "dianshizhibo/dianshiju.m3u",
         "format": "txt",
     },
 ]
