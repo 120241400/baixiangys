@@ -34,4 +34,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Auto-update M3U playlists"
-          file_pattern: "lists/source_m3u.m3u lists/source_txt.m3u"
+          file_pattern: "dianshizhibo/huya.m3u dianshizhibo/dianshiji.m3u"
