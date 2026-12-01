@@ -1,22 +1,37 @@
-name: Daily Keep-Alive Commit
+name: Update M3U Playlists
+
 on:
   schedule:
-    - cron: '0 0 * * *' # 每天 UTC 00:00 执行
-  workflow_dispatch: # 保留手动触发选项
-
-permissions:
-  contents: write
+    # UTC 04:18 和 12:18
+    # 对应北京时间 12:18 和 20:18
+    - cron: '18 4,12 * * *'
+  workflow_dispatch:
 
 jobs:
-  keep-alive:
+  update-playlists:
     runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
     steps:
-      - uses: actions/checkout@v4
-      - name: Configure Git
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-      - name: Create empty commit
-        run: git commit --allow-empty -m "Daily keep-alive commit"
-      - name: Push changes
-        run: git push
+          pip install requests
+
+      - name: Fetch and generate playlists
+        run: python scripts/fetch_and_generate.py
+
+      - name: Commit and push changes
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Auto-update M3U playlists"
+          file_pattern: "lists/source_m3u.m3u lists/source_txt.m3u"
