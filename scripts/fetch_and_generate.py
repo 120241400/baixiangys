@@ -7,14 +7,14 @@ from pathlib import Path
 SOURCES = [
     {
         # 第一个 PHP：直接输出 M3U，原样保存
-        "url": "https://example.com/api_a.php",
-        "output": "lists/source_m3u.m3u",
+        "url": "https://fggjgfj.prophp.org/888/huya/pyy.php",
+        "output": "dianshizhibo/huya.m3u",
         "format": "m3u",
     },
     {
         # 第二个 PHP：输出 TXT，解析后生成 M3U
-        "url": "https://example.com/api_b.php",
-        "output": "lists/source_txt.m3u",
+        "url": "http://wangqing.vip/zhuiju",
+        "output": "dianshizhibo/dianshiji.m3u",
         "format": "txt",
     },
 ]
