@@ -1,15 +1,16 @@
-name: Update M3U Playlists
+name: Update Playlists
 
 on:
   schedule:
     # UTC 04:18 和 12:18
     # 对应北京时间 12:18 和 20:18
-    - cron: '10 4,12 * * *'
+    - cron: '18 4,12 * * *'
   workflow_dispatch:
 
 jobs:
   update-playlists:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     permissions:
       contents: write
@@ -33,5 +34,7 @@ jobs:
       - name: Commit and push changes
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Auto-update M3U playlists"
-          file_pattern: "dianshizhibo/huya.m3u dianshizhibo/dianshiju.m3u"
+          commit_message: "Auto-update Playlists"
+          # 这里同步改成了 dianshiju.txt
+          file_pattern: "dianshizhibo/huya.m3u dianshizhibo/dianshiju.txt"
+          disable_globbing: true
