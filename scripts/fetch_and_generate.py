@@ -7,10 +7,10 @@ import sys
 # ============================================================
 SOURCES = [
     {
-        # 第一个：直接输出 M3U，保存为 m3u
+        # 第一个：输出 TXT，原样保存为 txt
         "url": "http://wangqing.vip/tv/huya/",
-        "output": "dianshizhibo/huya.m3u",
-        "format": "m3u",
+        "output": "dianshizhibo/huya.txt",
+        "format": "txt",
     },
     {
         # 第二个：输出 TXT，原样保存为 txt
