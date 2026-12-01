@@ -8,7 +8,7 @@ import sys
 SOURCES = [
     {
         # 第一个：直接输出 M3U，保存为 m3u
-        "url": "https://fggjgfj.prophp.org/888/huya/1.php",
+        "url": "http://wangqing.vip/tv/huya/",
         "output": "dianshizhibo/huya.m3u",
         "format": "m3u",
     },
