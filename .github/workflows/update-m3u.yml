@@ -36,5 +36,5 @@ jobs:
         with:
           commit_message: "Auto-update Playlists"
           # 这里同步改成了 dianshiju.txt
-          file_pattern: "dianshizhibo/huya.m3u dianshizhibo/dianshiju.txt"
+          file_pattern: "dianshizhibo/huya.txt dianshizhibo/dianshiju.txt"
           disable_globbing: true
