@@ -520,8 +520,8 @@ GRTN生活频道,webview://https://www.gdtv.cn/tvChannelDetail/102
 哈尔滨影视,webview://https://www.hrbtv.net/folder79/folder87/
 
 吉林频道,#genre#
-吉林卫视,https://gh-proxy.org/https://raw.githubusercontent.com/120241400/baixiangys/main/dianshizhibo/jiexi/jilin.js?id=jlws
-吉林都市,https://gh-proxy.com/https://raw.githubusercontent.com/TvWasm/cjs/main/k-web/ku9/js/jltv.js?id=ds
+吉林卫视,https://gh-proxy.org/https://raw.githubusercontent.com/120241400/baixiangys/main/dianshizhibo/jiexi/k-web/ku9/js/jilin.js?id=jlws
+吉林都市,https://gh-proxy.org/https://raw.githubusercontent.com/120241400/baixiangys/main/dianshizhibo/jiexi/k-web/ku9/js/jilin.js?id=ds
 吉林生活,https://gh-proxy.com/https://raw.githubusercontent.com/TvWasm/cjs/main/k-web/ku9/js/jltv.js?id=sh
 吉林影视,https://gh-proxy.com/https://raw.githubusercontent.com/TvWasm/cjs/main/k-web/ku9/js/jltv.js?id=ys
 吉林乡村,https://gh-proxy.com/https://raw.githubusercontent.com/TvWasm/cjs/main/k-web/ku9/js/jltv.js?id=xc
