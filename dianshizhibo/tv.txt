@@ -526,7 +526,7 @@ GRTN生活频道,webview://https://www.gdtv.cn/tvChannelDetail/102
 吉林影视,https://gh-proxy.org/https://raw.githubusercontent.com/120241400/baixiangys/main/dianshizhibo/jiexi/k-web/ku9/js/jilin.js?id=ys
 吉林乡村,https://gh-proxy.org/https://raw.githubusercontent.com/120241400/baixiangys/main/dianshizhibo/jiexi/k-web/ku9/js/jilin.js?id=xc
 吉林综艺文化,https://gh-proxy.org/https://raw.githubusercontent.com/120241400/baixiangys/main/dianshizhibo/jiexi/k-web/ku9/js/jilin.js?id=zy
-长春综合1,https://gh-proxy.com/https://raw.githubusercontent.com/TvWasm/cjs/main/k-web/ku9/js/jltv.js?id=cc
+长春综合,https://gh-proxy.org/https://raw.githubusercontent.com/120241400/baixiangys/main/dianshizhibo/jiexi/k-web/ku9/js/jilin.js?id=cc
 
 四川频道,#genre#
 绵竹综合,webview://https://web.guangdianyun.tv/tv/?id=1933&uin=3277
