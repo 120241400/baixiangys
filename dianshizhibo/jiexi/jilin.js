@@ -1,4 +1,4 @@
-﻿/* 吉林广播电视台直播源解析。兼容 nTv/KU9 的同步脚本执行环境。 */
+/* 吉林广播电视台直播源解析。兼容 nTv/KU9 的同步脚本执行环境。 */
 function main(item) {
     var sourceUrl = item && item.url ? String(item.url) : String(item || '');
     var idMatch = sourceUrl.match(/[?&]id=([^&#]+)/i);
