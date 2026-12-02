@@ -141,15 +141,12 @@ CCTV怀旧剧场频道,webview://https://yangshipin.cn/tv/home?pid=600099620
 湖北生活,webview://https://news.hbtv.com.cn/app/tv/436
 湖北教育,webview://https://news.hbtv.com.cn/app/tv/437
 湖北垄上,webview://https://news.hbtv.com.cn/app/tv/438
-十堰新闻综合,webview://https://www.syiptv.com/tv?station_id=1
-十堰经济旅游,webview://https://www.syiptv.com/tv?station_id=3
+十堰新闻综合,https://p8.vzan.com/slowlive/107436374931822089/live.m3u8?zbid=351104&amp;tpid=1182075904
+十堰经济旅游,https://p8.vzan.com/slowlive/984657316521891422/live.m3u8?zbid=351104&amp;tpid=1200789290
 荆门新闻综合,webview://http://cjy.jptnews.cn/p/353048.html
 荆门科教文旅,webview://http://cjy.jptnews.cn/p/353049.html
-荆州新闻综合,webview://http://m-jingzhou.cjyun.org/dszb
 宜昌三峡综合,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 宜昌三峡旅游生活,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
-随州综合,webview://http://m-suizhou.cjyun.org/dsgb?20220318
-随州农村,webview://http://m-suizhou.cjyun.org/dsgb?20220318&ujs=JCQoJyN2aWRlb193cmFwIGxpJykuZmlsdGVyKGZ1bmN0aW9uKCkge3JldHVybiAkJCh0aGlzKS50ZXh0KCkudHJpbSgpID09PSAn6ZqP5bee5Yac5p2RJzt9KS5jbGljaygpOw==
 恩施文旅,webview://https://web.guangdianyun.tv/tv/1811?uin=3179
 
 广东频道,#genre#
