@@ -1,4 +1,4 @@
-﻿央视高清,#genre#
+﻿央视直播,#genre#
 CCTV1综合,webview://https://tv.cctv.com/live/cctv1/
 CCTV2财经,webview://https://tv.cctv.com/live/cctv2/
 CCTV3综艺,webview://https://tv.cctv.com/live/cctv3/
