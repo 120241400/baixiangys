@@ -86,26 +86,26 @@ CCTV4(美),webview://https://tv.cctv.com/live/cctvamerica/
 新疆卫视,webview://https://yangshipin.cn/tv/home?pid=600152138
 
 央视备用,#genre#
-CCTV-1 综合,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv1_1/index.m3u8?b=200-4000
-CCTV-2 财经,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv2_1/index.m3u8?b=200-4000
-CCTV-3 综艺,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv3_1/index.m3u8?b=200-4000
-CCTV-4 中文国际（亚）,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv4_1/index.m3u8?b=200-4000
-CCTV-5 体育,https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5_1/index.m3u8?b=200-4000
-CCTV-5+ 体育赛事,https://ldcctvwbcdtxy.liveplay.myqcloud.com/ldcctvwbcd/cdrmldcctv5plus_1/index.m3u8?b=200-4000
-CCTV-6 电影,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?b=200-4000
-CCTV-7 国防军事,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv7_1/index.m3u8?b=200-4000
-CCTV-8 电视剧,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8?b=200-4000
-CCTV-9 纪录,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv9_1/index.m3u8?b=200-2100
-CCTV-10 科教,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv10_1/index.m3u8?b=200-4000
-CCTV-11 戏曲,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv11_1/index.m3u8?b=200-4000
-CCTV-12 社会与法,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?b=200-4000
-CCTV-13 新闻,https://ldncctvwbcdbd.a.bdydns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?b=200-4000
-CCTV-14 少儿,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv14_1/index.m3u8?b=200-2100
-CCTV-15 音乐,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv15_1/index.m3u8?b=200-4000
-CCTV-16 奥林匹克,https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv16_1/index.m3u8?b=200-4000
-CCTV-17 农业农村,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?b=200-4000
-CCTV-4 中文国际（欧）,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctveurope_1/index.m3u8?b=200-4000
-CCTV-4 中文国际（美）,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctvamerica_1/index.m3u8?b=200-4000
+CCTV1综合,webview://https://tv.cctv.com/live/cctv1/
+CCTV2财经,webview://https://tv.cctv.com/live/cctv2/
+CCTV3综艺,webview://https://tv.cctv.com/live/cctv3/
+CCTV4中文国际,webview://https://tv.cctv.com/live/cctv4/
+CCTV5体育,webview://https://tv.cctv.com/live/cctv5/
+CCTV5+体育赛事,webview://https://tv.cctv.com/live/cctv5plus/
+CCTV6电影,webview://https://tv.cctv.com/live/cctv6/
+CCTV7国防军事,webview://https://tv.cctv.com/live/cctv7/
+CCTV8电视剧,webview://https://tv.cctv.com/live/cctv8/
+CCTV9纪录,webview://https://tv.cctv.com/live/cctvjilu/
+CCTV10科教,webview://https://tv.cctv.com/live/cctv10/
+CCTV11戏曲,webview://https://tv.cctv.com/live/cctv11/
+CCTV12社会与法,webview://https://tv.cctv.com/live/cctv12/
+CCTV13新闻,webview://https://tv.cctv.com/live/cctv13/
+CCTV14少儿,webview://https://tv.cctv.com/live/cctvchild/
+CCTV15音乐,webview://https://tv.cctv.com/live/cctv15/
+CCTV16奥林匹克,webview://https://tv.cctv.com/live/cctv16/
+CCTV17农业农村,webview://https://tv.cctv.com/live/cctv17/
+CCTV4中文国际（欧洲版）,webview://https://tv.cctv.com/live/cctveurope/
+CCTV4中文国际（美洲版）,webview://https://tv.cctv.com/live/cctvamerica/
 
 山东频道,#genre#
 山东卫视主,webview://https://yangshipin.cn/tv/home?pid=600002513
@@ -287,8 +287,7 @@ CCTV-4 中文国际（美）,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cd
 菏泽二套,webview://https://web.guangdianyun.tv/tv/3493?uin=4042
 
 少儿频道,#genre#
-央视少儿,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv14_1/index.m3u8?b=200-2100
-CCTV14,webview://https://tv.cctv.com/live/cctvchild/
+央视少儿,webview://https://tv.cctv.com/live/cctvchild/
 山东少儿,webview://https://v.iqilu.com/live/sepd/
 浙江少儿,webview://https://www.cztv.com/liveTV/108
 深圳少儿,webview://https://www.sztv.com.cn/dianshi.shtml?id=7881
@@ -310,8 +309,8 @@ CCTV14,webview://https://tv.cctv.com/live/cctvchild/
 山东教育,webview://https://www.sdetv.com.cn/edu/pc/live/index.html
 
 影视频道,#genre#
-CCTV6,https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?b=200-4000
-CCTV8,https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8?b=200-4000
+CCTV6电影,webview://https://tv.cctv.com/live/cctv6/
+CCTV8电视剧,webview://https://tv.cctv.com/live/cctv8/
 杭州影视,webview://https://tv.hoolo.tv/utv/
 赤峰影视娱乐,webview://http://h5.cfrmw.cn/front-cloudlive-manage-h5/index.html?id=722728404075438080&company_id=1073#/
 广东影视,webview://https://www.gdtv.cn/tvChannelDetail/53
