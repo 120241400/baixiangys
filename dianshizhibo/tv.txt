@@ -54,7 +54,6 @@ CCTV第一剧场频道,webview://https://yangshipin.cn/tv/home?pid=600099655
 CCTV怀旧剧场频道,webview://https://yangshipin.cn/tv/home?pid=600099620
 
 山东频道,#genre#
-山东卫视,webview://https://yangshipin.cn/tv/home?pid=600002513
 山东卫视主,webview://https://yangshipin.cn/tv/home?pid=600002513
 山东卫视备,webview://https://v.iqilu.com/live/sdtv/
 山东齐鲁,webview://https://v.iqilu.com/live/qlpd/
