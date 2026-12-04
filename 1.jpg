@@ -30,6 +30,14 @@
       "api": "./xiutan/drpy2.min.js",
       "ext": "./zhanjs/铜牌影视.js"
     },
+      {
+      "key": "骚火",
+      "name": "骚火高清",
+      "type": 3,
+      "playerType": "2",
+      "api": "./xiutan/drpy2.min.js",
+      "ext": "./zhanjs/骚火.js"
+      }, 
     {
       "key": "永乐视频",
       "name": "👑永乐视频",
