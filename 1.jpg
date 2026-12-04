@@ -36,7 +36,7 @@
       "type": 3,
       "playerType": "2",
       "api": "./xiutan/drpy2.min.js",
-      "ext": "https://cdn.jsdelivr.net/gh/yxcqr/drpy@master/js/%E9%AA%9A%E7%81%AB.js"
+      "ext": "https://cdn.jsdelivr.net.cn/gh/yxcqr/drpy@master/js/%E9%AA%9A%E7%81%AB.js"
       }, 
     {
       "key": "永乐视频",
