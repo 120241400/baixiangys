@@ -586,6 +586,7 @@ GRTN生活频道,webview://https://www.gdtv.cn/tvChannelDetail/102
 CCTV6电影,webview://https://tv.cctv.com/live/cctv6/
 CCTV8电视剧,webview://https://tv.cctv.com/live/cctv8/
 杭州影视,webview://https://tv.hoolo.tv/utv/
+南宁影视娱乐,http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 赤峰影视娱乐,webview://http://h5.cfrmw.cn/front-cloudlive-manage-h5/index.html?id=722728404075438080&company_id=1073#/
 广东影视,webview://https://www.gdtv.cn/tvChannelDetail/53
 黑龙江影视,webview://https://www.dbw.cn/zhibodan/zhibo_dan/hljys/
