@@ -39,26 +39,12 @@
       "ext": "https://cdn.jsdelivr.net.cn/gh/yxcqr/drpy@master/js/%E9%AA%9A%E7%81%AB.js"
       }, 
     {
-      "key": "永乐视频",
-      "name": "👑永乐视频",
-      "type": 3,
-      "api": "./xiutan/drpy2.min.js",
-      "ext": "./zhanjs/永乐视频.js"
-    },
-    {
-      "key": "厂长视频",
-      "name": "👑厂长视频",
-      "type": 3,
-      "api": "./xiutan/drpy2.min.js",
-      "ext": "./zhanjs/czspp.js"
-    },
-    {
       "key": "聚二（官）",
       "name": "👑官方高清",
       "type": 3,
       "playerType": "2",
       "api": "./xiutan/drpy2.min.js",
-      "ext": "./zhanjs/腾腾（官）.js"
+      "ext": "./zhanjs/酷酷（官）.js"
     },
     {
       "key": "官方解析",
@@ -250,30 +236,6 @@
       "categories": [
         "国产剧",
         "国产动漫",
-        "日韩动漫",
-        "大陆综艺",
-        "韩国剧",
-        "日本剧",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片"
-      ]
-    },
-    {
-      "key": "七",
-      "name": "🥜豆瓣资源",
-      "type": 1,
-      "api": "https://caiji.dbzy5.com/api.php/provide/vod/from/dbm3u8/",
-      "searchable": 1,
-      "filterable": 0,
-      "changeable": 1,
-      "categories": [
-        "内地剧",
-        "短剧",
-        "中国动漫",
         "日韩动漫",
         "大陆综艺",
         "韩国剧",
@@ -594,6 +556,16 @@
       "name": "🦋巨量资源",
       "type": 0,
       "api": "https://api.juliang.live/api/provide/vod/from/jlm3u8/at/xml/",
+      "playUrl": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "芒果",
+      "name": "🥭芒果资源",
+      "type": 0,
+      "api": "https://caiji.mgzyapi.com/api.php/provide/vod/from/mgm3u8/at/xml/",
       "playUrl": "",
       "searchable": 1,
       "quickSearch": 1,
