@@ -234,15 +234,6 @@ CCTV怀旧剧场频道,webview://https://yangshipin.cn/tv/home?pid=600099620
 
 北京频道,#genre#
 北京卫视,webview://https://yangshipin.cn/tv/home?pid=600002309
-北京文艺,http://192.151.150.154/live/btv2.m3u8
-北京科教,http://192.151.150.154/live/btv3.m3u8
-北京影视,http://192.151.150.154/live/btv4.m3u8
-北京财经,http://192.151.150.154/live/btv5.m3u8
-北京体育休闲,http://192.151.150.154/live/btv6.m3u8
-北京生活,http://192.151.150.154/live/btv7.m3u8
-北京青年,http://192.151.150.154/live/btv8.m3u8
-北京卡酷少儿,http://192.151.150.154/live/btvkk.m3u8
-
 
 江苏频道,#genre#
 江苏卫视,webview://https://yangshipin.cn/tv/home?pid=600002521
