@@ -1,17 +1,5 @@
 ﻿【国产剧】👑,#genre#
-采集时间23:28,https://file.icve.com.cn/file_doc/724/742/B52B985111273159875A38EEE40DAA98.mp4
-
-家在澳门,#genre#
-第01集,https://v.lzcdn27.com/20261215/23937_2091298e/index.m3u8
-第02集,https://v.lzcdn27.com/20261215/23936_48088fa5/index.m3u8
-第03集,https://v.lzcdn27.com/20261216/24030_9213e6f8/index.m3u8
-第04集,https://v.lzcdn27.com/20261216/24029_6559f9d1/index.m3u8
-
-广州风云,#genre#
-第01集,https://v.lzcdn27.com/20261216/24020_dc19aadb/index.m3u8
-第02集,https://v.lzcdn27.com/20261216/24023_361067f3/index.m3u8
-第03集,https://v.lzcdn27.com/20261216/24022_e006a574/index.m3u8
-第04集,https://v.lzcdn27.com/20261216/24021_badd7667/index.m3u8
+采集时间19:03,https://file.icve.com.cn/file_doc/724/742/B52B985111273159875A38EEE40DAA98.mp4
 
 新聊斋,#genre#
 第01集,https://v.lzcdn27.com/20261216/24015_ec538b02/index.m3u8
@@ -20,6 +8,8 @@
 第04集,https://v.lzcdn27.com/20261216/24016_2be4d844/index.m3u8
 第05集,https://v.lzcdn27.com/20261216/24017_f520029d/index.m3u8
 第06集,https://v.lzcdn27.com/20261216/24018_9cda87b3/index.m3u8
+第07集,https://v.lzcdn27.com/20261217/24109_ab902f79/index.m3u8
+第08集,https://v.lzcdn27.com/20261217/24110_5942f536/index.m3u8
 
 古乐风华录,#genre#
 第01集,https://v.lzcdn27.com/20261129/22890_0f178485/index.m3u8
@@ -54,6 +44,14 @@
 第30集,https://v.lzcdn27.com/20261214/23852_fbe63b4d/index.m3u8
 第31集,https://v.lzcdn27.com/20261215/23924_6563cd04/index.m3u8
 第32集,https://v.lzcdn27.com/20261216/24012_43d9470b/index.m3u8
+第33集,https://v.lzcdn27.com/20261217/24108_41d3faa1/index.m3u8
+第34集,https://v.lzcdn27.com/20261217/24107_ee9dd281/index.m3u8
+
+隐瞒之事,#genre#
+第01集,https://v.lzcdn27.com/20261217/24065_1b13ccb8/index.m3u8
+第02集,https://v.lzcdn27.com/20261217/24064_18b5b075/index.m3u8
+第03集,https://v.lzcdn27.com/20261217/24063_0d959026/index.m3u8
+第04集,https://v.lzcdn27.com/20261217/24085_a9938252/index.m3u8
 
 云初令,#genre#
 第01集,https://v.lzcdn27.com/20261209/23533_f062941b/index.m3u8
@@ -75,6 +73,11 @@
 第17集,https://v.lzcdn27.com/20261215/23925_1cc7392e/index.m3u8
 第18集,https://v.lzcdn27.com/20261216/24011_21866172/index.m3u8
 第19集,https://v.lzcdn27.com/20261216/24010_cb51eca8/index.m3u8
+第20集,https://v.lzcdn27.com/20261217/24080_e2437359/index.m3u8
+第21集,https://v.lzcdn27.com/20261217/24079_a1f5cba0/index.m3u8
+第22集,https://v.lzcdn27.com/20261217/24084_64165277/index.m3u8
+第23集,https://v.lzcdn27.com/20261217/24083_aed4c648/index.m3u8
+第24集,https://v.lzcdn27.com/20261217/24082_c02cbd07/index.m3u8
 
 我拿什么奉献给你,#genre#
 第01集,https://v.lzcdn27.com/20261202/23076_dfbb6e8e/index.m3u8
@@ -111,6 +114,8 @@
 第32集,https://v.lzcdn27.com/20261215/23900_73fa99ac/index.m3u8
 第33集,https://v.lzcdn27.com/20261216/23964_81b85cb8/index.m3u8
 第34集,https://v.lzcdn27.com/20261216/23965_ea8a664f/index.m3u8
+第35集,https://v.lzcdn27.com/20261217/24066_64e1e8b2/index.m3u8
+第36集,https://v.lzcdn27.com/20261217/24067_0b1b969e/index.m3u8
 
 火场追凶,#genre#
 第01集,https://v.lzcdn27.com/20261211/23654_15d9c6c0/index.m3u8
@@ -123,6 +128,7 @@
 第08集,https://v.lzcdn27.com/20261214/23821_1783a1fc/index.m3u8
 第09集,https://v.lzcdn27.com/20261215/23923_a46feec1/index.m3u8
 第10集,https://v.lzcdn27.com/20261216/23953_46bc7384/index.m3u8
+第11集,https://v.lzcdn27.com/20261217/24059_292a28ed/index.m3u8
 
 胜意昭华,#genre#
 第01集,https://v.lzcdn27.com/20261210/23592_16c8dd4a/index.m3u8
@@ -140,6 +146,19 @@
 第13集,https://v.lzcdn27.com/20261215/23902_85ca3f68/index.m3u8
 第14集,https://v.lzcdn27.com/20261216/23949_04f7b3e9/index.m3u8
 第15集,https://v.lzcdn27.com/20261216/23948_ab0aca8c/index.m3u8
+第16集,https://v.lzcdn27.com/20261217/24058_1abaa54c/index.m3u8
+
+家在澳门,#genre#
+第01集,https://v.lzcdn27.com/20261215/23937_2091298e/index.m3u8
+第02集,https://v.lzcdn27.com/20261215/23936_48088fa5/index.m3u8
+第03集,https://v.lzcdn27.com/20261216/24030_9213e6f8/index.m3u8
+第04集,https://v.lzcdn27.com/20261216/24029_6559f9d1/index.m3u8
+
+广州风云,#genre#
+第01集,https://v.lzcdn27.com/20261216/24020_dc19aadb/index.m3u8
+第02集,https://v.lzcdn27.com/20261216/24023_361067f3/index.m3u8
+第03集,https://v.lzcdn27.com/20261216/24022_e006a574/index.m3u8
+第04集,https://v.lzcdn27.com/20261216/24021_badd7667/index.m3u8
 
 此刻的生活,#genre#
 第01集,https://v.lzcdn27.com/20261203/23185_ea0423b7/index.m3u8
@@ -910,45 +929,3 @@
 第14集,https://v.lfthirtytwo.com/20261112/11804_9a0b4df2/index.m3u8
 第15集,https://v.lfthirtytwo.com/20261112/11803_c0da4f92/index.m3u8
 第16集,https://v.lfthirtytwo.com/20261112/11802_9d81a981/index.m3u8
-
-尚公主,#genre#
-第01集,https://v.lzcdn27.com/20261023/20013_b31b31e1/index.m3u8
-第02集,https://v.lzcdn27.com/20261023/20012_b1602568/index.m3u8
-第03集,https://v.lzcdn27.com/20261023/20011_20853601/index.m3u8
-第04集,https://v.lzcdn27.com/20261023/20031_9b0d9579/index.m3u8
-第05集,https://v.lzcdn27.com/20261024/20124_ef5cf881/index.m3u8
-第06集,https://v.lzcdn27.com/20261024/20125_d44a3991/index.m3u8
-第07集,https://v.lzcdn27.com/20261025/20193_2c6c02ff/index.m3u8
-第08集,https://v.lzcdn27.com/20261025/20194_c1a89d5c/index.m3u8
-第09集,https://v.lzcdn27.com/20261026/20310_dcedd713/index.m3u8
-第10集,https://v.lzcdn27.com/20261026/20315_43a35aa5/index.m3u8
-第11集,https://v.lzcdn27.com/20261027/20413_56e53e5e/index.m3u8
-第12集,https://v.lzcdn27.com/20261027/20416_ad41022a/index.m3u8
-第13集,https://v.lzcdn27.com/20261028/20514_1e59faf5/index.m3u8
-第14集,https://v.lzcdn27.com/20261028/20515_b80aee8b/index.m3u8
-第15集,https://v.lzcdn27.com/20261029/20624_f0a9422f/index.m3u8
-第16集,https://v.lzcdn27.com/20261029/20625_4b776c21/index.m3u8
-第17集,https://v.lzcdn27.com/20261030/20758_9d1354f6/index.m3u8
-第18集,https://v.lzcdn27.com/20261030/20771_e274d005/index.m3u8
-第19集,https://v.lzcdn27.com/20261031/20880_c14fa739/index.m3u8
-第20集,https://v.lzcdn27.com/20261031/20881_6eeac304/index.m3u8
-第21集,https://v.lzcdn27.com/20261101/20981_38cc7bfd/index.m3u8
-第22集,https://v.lzcdn27.com/20261101/20986_b6bce7eb/index.m3u8
-第23集,https://v.lzcdn27.com/20261102/21123_f115051d/index.m3u8
-第24集,https://v.lzcdn27.com/20261103/21227_cce1b87c/index.m3u8
-第25集,https://v.lzcdn27.com/20261104/21343_beb7ed80/index.m3u8
-第26集,https://v.lzcdn27.com/20261105/21456_2335db75/index.m3u8
-第27集,https://v.lzcdn27.com/20261105/21482_e8988964/index.m3u8
-第28集,https://v.lzcdn27.com/20261106/21606_7128a416/index.m3u8
-第29集,https://v.lzcdn27.com/20261106/21621_dc7040eb/index.m3u8
-第30集,https://v.lzcdn27.com/20261107/21696_b9363c8e/index.m3u8
-第31集,https://v.lzcdn27.com/20261107/21720_3ff03d6e/index.m3u8
-第32集,https://v.lzcdn27.com/20261108/21751_68518d50/index.m3u8
-第33集,https://v.lzcdn27.com/20261108/21763_9979e133/index.m3u8
-第34集,https://v.lzcdn27.com/20261109/21807_dc639362/index.m3u8
-第35集,https://v.lzcdn27.com/20261110/21880_1b7716d2/index.m3u8
-第36集,https://v.lzcdn27.com/20261111/21928_f21ce411/index.m3u8
-第37集,https://v.lzcdn27.com/20261111/21929_84208e73/index.m3u8
-第38集,https://v.lzcdn27.com/20261111/21930_d9810d12/index.m3u8
-第39集,https://v.lzcdn27.com/20261111/21933_465b8893/index.m3u8
-第40集,https://v.lzcdn27.com/20261111/21934_e3a54497/index.m3u8
