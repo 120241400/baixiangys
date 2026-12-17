@@ -1,5 +1,27 @@
 ﻿【国产剧】👑,#genre#
-采集时间19:03,https://file.icve.com.cn/file_doc/724/742/B52B985111273159875A38EEE40DAA98.mp4
+采集时间01:57,https://file.icve.com.cn/file_doc/724/742/B52B985111273159875A38EEE40DAA98.mp4
+
+家在澳门,#genre#
+第01集,https://v.lzcdn27.com/20261215/23937_2091298e/index.m3u8
+第02集,https://v.lzcdn27.com/20261215/23936_48088fa5/index.m3u8
+第03集,https://v.lzcdn27.com/20261216/24030_9213e6f8/index.m3u8
+第04集,https://v.lzcdn27.com/20261216/24029_6559f9d1/index.m3u8
+第05集,https://v.lzcdn27.com/20261217/24120_10a2e470/index.m3u8
+第06集,https://v.lzcdn27.com/20261217/24119_2308fe76/index.m3u8
+
+刺灯,#genre#
+第01集,https://v.lzcdn27.com/20261210/23634_0a2fc65a/index.m3u8
+第02集,https://v.lzcdn27.com/20261210/23635_d19eeb4c/index.m3u8
+第03集,https://v.lzcdn27.com/20261210/23636_f4a6da43/index.m3u8
+第04集,https://v.lzcdn27.com/20261217/24118_bcefef1d/index.m3u8
+
+广州风云,#genre#
+第01集,https://v.lzcdn27.com/20261216/24020_dc19aadb/index.m3u8
+第02集,https://v.lzcdn27.com/20261216/24023_361067f3/index.m3u8
+第03集,https://v.lzcdn27.com/20261216/24022_e006a574/index.m3u8
+第04集,https://v.lzcdn27.com/20261216/24021_badd7667/index.m3u8
+第05集,https://v.lzcdn27.com/20261217/24111_0133c327/index.m3u8
+第06集,https://v.lzcdn27.com/20261217/24112_2adc3876/index.m3u8
 
 新聊斋,#genre#
 第01集,https://v.lzcdn27.com/20261216/24015_ec538b02/index.m3u8
@@ -148,18 +170,6 @@
 第15集,https://v.lzcdn27.com/20261216/23948_ab0aca8c/index.m3u8
 第16集,https://v.lzcdn27.com/20261217/24058_1abaa54c/index.m3u8
 
-家在澳门,#genre#
-第01集,https://v.lzcdn27.com/20261215/23937_2091298e/index.m3u8
-第02集,https://v.lzcdn27.com/20261215/23936_48088fa5/index.m3u8
-第03集,https://v.lzcdn27.com/20261216/24030_9213e6f8/index.m3u8
-第04集,https://v.lzcdn27.com/20261216/24029_6559f9d1/index.m3u8
-
-广州风云,#genre#
-第01集,https://v.lzcdn27.com/20261216/24020_dc19aadb/index.m3u8
-第02集,https://v.lzcdn27.com/20261216/24023_361067f3/index.m3u8
-第03集,https://v.lzcdn27.com/20261216/24022_e006a574/index.m3u8
-第04集,https://v.lzcdn27.com/20261216/24021_badd7667/index.m3u8
-
 此刻的生活,#genre#
 第01集,https://v.lzcdn27.com/20261203/23185_ea0423b7/index.m3u8
 第02集,https://v.lzcdn27.com/20261203/23186_e635af4f/index.m3u8
@@ -302,11 +312,6 @@
 第10集,https://v.lzcdn27.com/20261211/23669_d8724ba5/index.m3u8
 第11集,https://v.lzcdn27.com/20261211/23671_d60eef8b/index.m3u8
 第12集,https://v.lzcdn27.com/20261211/23670_8e1f5ab7/index.m3u8
-
-刺灯,#genre#
-第01集,https://v.lzcdn27.com/20261210/23634_0a2fc65a/index.m3u8
-第02集,https://v.lzcdn27.com/20261210/23635_d19eeb4c/index.m3u8
-第03集,https://v.lzcdn27.com/20261210/23636_f4a6da43/index.m3u8
 
 十万狂花入梦来,#genre#
 第01集,https://v.lzcdn27.com/20261115/22073_51a05d85/index.m3u8
