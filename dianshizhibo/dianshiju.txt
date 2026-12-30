@@ -1,5 +1,5 @@
 ﻿【国产剧】👑,#genre#
-采集时间19:59,https://file.icve.com.cn/file_doc/724/742/B52B985111273159875A38EEE40DAA98.mp4
+采集时间03:43,https://file.icve.com.cn/file_doc/724/742/B52B985111273159875A38EEE40DAA98.mp4
 
 明日乐园,#genre#
 第01集,https://v.lzcdn27.com/20261224/24644_8aa63eba/index.m3u8
@@ -12,6 +12,7 @@
 第08集,https://v.lzcdn27.com/20261227/24847_63525a8e/index.m3u8
 第09集,https://v.lzcdn27.com/20261229/25029_f60942bc/index.m3u8
 第10集,https://v.lzcdn27.com/20261230/25110_d47ca118/index.m3u8
+第11集,https://v.lzcdn27.com/20261231/25118_aeb2a8c9/index.m3u8
 
 广州风云,#genre#
 第01集,https://v.lzcdn27.com/20261216/24020_dc19aadb/index.m3u8
