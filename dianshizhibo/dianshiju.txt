@@ -1,11 +1,29 @@
 ﻿【国产剧】👑,#genre#
-采集时间20:29,https://file.icve.com.cn/file_doc/724/742/B52B985111273159875A38EEE40DAA98.mp4
+采集时间20:57,https://file.icve.com.cn/file_doc/724/742/B52B985111273159875A38EEE40DAA98.mp4
 
-归途2026,#genre#
-第01集,https://v.lzcdn27.com/20261224/24646_c2e21106/index.m3u8
-第02集,https://v.lzcdn27.com/20261224/24645_33809a01/index.m3u8
-第03集,https://v.lzcdn27.com/20261231/25193_dc61c011/index.m3u8
-第04集,https://v.lzcdn27.com/20261231/25194_4590729f/index.m3u8
+刺灯,#genre#
+第01集,https://v.lzcdn27.com/20261210/23634_0a2fc65a/index.m3u8
+第02集,https://v.lzcdn27.com/20261210/23635_d19eeb4c/index.m3u8
+第03集,https://v.lzcdn27.com/20261210/23636_f4a6da43/index.m3u8
+第04集,https://v.lzcdn27.com/20261217/24118_bcefef1d/index.m3u8
+第05集,https://v.lzcdn27.com/20261218/24229_5b67aafb/index.m3u8
+第06集,https://v.lzcdn27.com/20261225/24671_850ac9c7/index.m3u8
+第07集,https://v.lzcdn27.com/20261225/24746_58e372c4/index.m3u8
+第08集,https://v.lzcdn27.com/20261231/25197_cdee9e5f/index.m3u8
+第09集,https://v.lzcdn27.com/20270101/25255_53baea25/index.m3u8
+
+猎心计划,#genre#
+第01集,https://v.lfthirtytwo.com/20261220/13761_50cc5faf/index.m3u8
+第02集,https://v.lfthirtytwo.com/20261220/13762_32cf6c88/index.m3u8
+第03集,https://v.lzcdn27.com/20261225/24743_719244ff/index.m3u8
+第04集,https://v.lzcdn27.com/20261226/24806_5bce9e86/index.m3u8
+第05集,https://v.lzcdn27.com/20270101/25254_8e8c9241/index.m3u8
+
+芳名三九,#genre#
+第01集,https://v.lzcdn27.com/20270101/25251_a6a7de0b/index.m3u8
+第02集,https://v.lzcdn27.com/20270101/25250_1e576f15/index.m3u8
+第03集,https://v.lzcdn27.com/20270101/25252_04a90ff1/index.m3u8
+第04集,https://v.lzcdn27.com/20270101/25253_7762f48e/index.m3u8
 
 明日乐园,#genre#
 第01集,https://v.lzcdn27.com/20261224/24644_8aa63eba/index.m3u8
@@ -20,6 +38,7 @@
 第10集,https://v.lzcdn27.com/20261230/25110_d47ca118/index.m3u8
 第11集,https://v.lzcdn27.com/20261231/25118_aeb2a8c9/index.m3u8
 第12集,https://v.lzcdn27.com/20261231/25186_126b5011/index.m3u8
+第13集,https://v.lzcdn27.com/20270101/25246_73142f6c/index.m3u8
 
 新聊斋,#genre#
 第01集,https://v.lzcdn27.com/20261216/24015_ec538b02/index.m3u8
@@ -56,6 +75,7 @@
 第32集,https://v.lzcdn27.com/20261229/25028_7e67a805/index.m3u8
 第33集,https://v.lzcdn27.com/20261230/25099_7de45c1d/index.m3u8
 第34集,https://v.lzcdn27.com/20261231/25185_3c51c4f8/index.m3u8
+第35集,https://v.lzcdn27.com/20270101/25245_b749a6e9/index.m3u8
 
 士兵荣耀,#genre#
 第01集,https://v.lzcdn27.com/20261229/25022_d2cbf408/index.m3u8
@@ -66,6 +86,8 @@
 第06集,https://v.lzcdn27.com/20261230/25098_03463098/index.m3u8
 第07集,https://v.lzcdn27.com/20261231/25181_89f6ca81/index.m3u8
 第08集,https://v.lzcdn27.com/20261231/25184_41275608/index.m3u8
+第09集,https://v.lzcdn27.com/20270101/25237_10a85061/index.m3u8
+第10集,https://v.lzcdn27.com/20270101/25244_62e516e7/index.m3u8
 
 美顺与长生,#genre#
 第01集,https://v.lzcdn27.com/20261228/24924_86919af2/index.m3u8
@@ -78,25 +100,8 @@
 第08集,https://v.lzcdn27.com/20261230/25096_af4dbf57/index.m3u8
 第09集,https://v.lzcdn27.com/20261231/25183_0083e3ee/index.m3u8
 第10集,https://v.lzcdn27.com/20261231/25182_8a826e57/index.m3u8
-
-我们生活在南京,#genre#
-第01集,https://v.lzcdn27.com/20261231/25153_56d40ae4/index.m3u8
-第02集,https://v.lzcdn27.com/20261231/25174_a6743988/index.m3u8
-第03集,https://v.lzcdn27.com/20261231/25175_196afd57/index.m3u8
-
-紫色大丽花,#genre#
-第01集,https://v.lzcdn27.com/20261224/24608_55501d17/index.m3u8
-第02集,https://v.lzcdn27.com/20261224/24640_f19faa08/index.m3u8
-第03集,https://v.lzcdn27.com/20261224/24641_bc6ed650/index.m3u8
-第04集,https://v.lzcdn27.com/20261225/24690_6d25de3a/index.m3u8
-第05集,https://v.lzcdn27.com/20261226/24759_39c41964/index.m3u8
-第06集,https://v.lzcdn27.com/20261227/24829_afe86298/index.m3u8
-第07集,https://v.lzcdn27.com/20261228/24883_33a087d5/index.m3u8
-第08集,https://v.lzcdn27.com/20261229/24964_d3fdffae/index.m3u8
-第09集,https://v.lzcdn27.com/20261230/25068_e4ab96e6/index.m3u8
-第10集,https://v.lzcdn27.com/20261231/25152_0af04629/index.m3u8
-第11集,https://v.lzcdn27.com/20261231/25173_abfcdbb8/index.m3u8
-第12集,https://v.lzcdn27.com/20261231/25172_8145c145/index.m3u8
+第11集,https://v.lzcdn27.com/20270101/25238_4d73e9e4/index.m3u8
+第12集,https://v.lzcdn27.com/20270101/25239_79330d91/index.m3u8
 
 隐瞒之事2026,#genre#
 第01集,https://v.lzcdn27.com/20261217/24065_1b13ccb8/index.m3u8
@@ -119,6 +124,16 @@
 第18集,https://v.lzcdn27.com/20261229/24967_c40f3392/index.m3u8
 第19集,https://v.lzcdn27.com/20261230/25069_f44c3f77/index.m3u8
 第20集,https://v.lzcdn27.com/20261231/25154_32884cec/index.m3u8
+第21集,https://v.lzcdn27.com/20270101/25232_0e1400a5/index.m3u8
+第22集,https://v.lzcdn27.com/20270101/25235_0d1879f5/index.m3u8
+第23集,https://v.lzcdn27.com/20270101/25234_b6bb9c05/index.m3u8
+第24集,https://v.lzcdn27.com/20270101/25236_01764d1e/index.m3u8
+
+我们生活在南京,#genre#
+第01集,https://v.lzcdn27.com/20261231/25153_56d40ae4/index.m3u8
+第02集,https://v.lzcdn27.com/20261231/25174_a6743988/index.m3u8
+第03集,https://v.lzcdn27.com/20261231/25175_196afd57/index.m3u8
+第04集,https://v.lzcdn27.com/20270101/25218_3dfc1fb4/index.m3u8
 
 渡君成凰,#genre#
 第01集,https://v.lzcdn27.com/20261228/24870_f026157e/index.m3u8
@@ -133,6 +148,35 @@
 第10集,https://v.lzcdn27.com/20261230/25064_67e8121f/index.m3u8
 第11集,https://v.lzcdn27.com/20261231/25146_fa6302e7/index.m3u8
 第12集,https://v.lzcdn27.com/20261231/25145_5e782a2e/index.m3u8
+第13集,https://v.lzcdn27.com/20270101/25216_187064c4/index.m3u8
+
+紫色大丽花,#genre#
+第01集,https://v.lzcdn27.com/20261224/24608_55501d17/index.m3u8
+第02集,https://v.lzcdn27.com/20261224/24640_f19faa08/index.m3u8
+第03集,https://v.lzcdn27.com/20261224/24641_bc6ed650/index.m3u8
+第04集,https://v.lzcdn27.com/20261225/24690_6d25de3a/index.m3u8
+第05集,https://v.lzcdn27.com/20261226/24759_39c41964/index.m3u8
+第06集,https://v.lzcdn27.com/20261227/24829_afe86298/index.m3u8
+第07集,https://v.lzcdn27.com/20261228/24883_33a087d5/index.m3u8
+第08集,https://v.lzcdn27.com/20261229/24964_d3fdffae/index.m3u8
+第09集,https://v.lzcdn27.com/20261230/25068_e4ab96e6/index.m3u8
+第10集,https://v.lzcdn27.com/20261231/25152_0af04629/index.m3u8
+第11集,https://v.lzcdn27.com/20261231/25173_abfcdbb8/index.m3u8
+第12集,https://v.lzcdn27.com/20261231/25172_8145c145/index.m3u8
+彩蛋01集,https://v.lzcdn27.com/20261231/25207_8c45a5b2/index.m3u8
+彩蛋02集,https://v.lzcdn27.com/20261231/25206_04ab97f8/index.m3u8
+彩蛋03集,https://v.lzcdn27.com/20261231/25205_dd811d48/index.m3u8
+
+最爱你的那十年,#genre#
+第01集,https://v.lzcdn27.com/20261225/24678_6628f638/index.m3u8
+第02集,https://v.lzcdn27.com/20261225/24679_e1bd8770/index.m3u8
+第03集,https://v.lzcdn27.com/20261231/25196_9d82c2f6/index.m3u8
+
+归途2026,#genre#
+第01集,https://v.lzcdn27.com/20261224/24646_c2e21106/index.m3u8
+第02集,https://v.lzcdn27.com/20261224/24645_33809a01/index.m3u8
+第03集,https://v.lzcdn27.com/20261231/25193_dc61c011/index.m3u8
+第04集,https://v.lzcdn27.com/20261231/25194_4590729f/index.m3u8
 
 广州风云,#genre#
 第01集,https://v.lzcdn27.com/20261216/24020_dc19aadb/index.m3u8
@@ -349,24 +393,9 @@
 第23集,https://v.lzcdn27.com/20261227/24832_279f0788/index.m3u8
 第24集,https://v.lzcdn27.com/20261227/24835_fbbcc9e8/index.m3u8
 
-猎心计划,#genre#
-第01集,https://v.lfthirtytwo.com/20261220/13761_50cc5faf/index.m3u8
-第02集,https://v.lfthirtytwo.com/20261220/13762_32cf6c88/index.m3u8
-第03集,https://v.lzcdn27.com/20261225/24743_719244ff/index.m3u8
-第04集,https://v.lzcdn27.com/20261226/24806_5bce9e86/index.m3u8
-
 恋战,#genre#
 第01集,https://v.lzcdn27.com/20261226/24750_beed3427/index.m3u8
 第02集,https://v.lzcdn27.com/20261226/24749_d8dce88f/index.m3u8
-
-刺灯,#genre#
-第01集,https://v.lzcdn27.com/20261210/23634_0a2fc65a/index.m3u8
-第02集,https://v.lzcdn27.com/20261210/23635_d19eeb4c/index.m3u8
-第03集,https://v.lzcdn27.com/20261210/23636_f4a6da43/index.m3u8
-第04集,https://v.lzcdn27.com/20261217/24118_bcefef1d/index.m3u8
-第05集,https://v.lzcdn27.com/20261218/24229_5b67aafb/index.m3u8
-第06集,https://v.lzcdn27.com/20261225/24671_850ac9c7/index.m3u8
-第07集,https://v.lzcdn27.com/20261225/24746_58e372c4/index.m3u8
 
 对家和我,#genre#
 第01集,https://v.lzcdn27.com/20261030/20767_0a398eab/index.m3u8
@@ -381,10 +410,6 @@
 第10集,https://v.lzcdn27.com/20261211/23704_dbd890be/index.m3u8
 第11集,https://v.lzcdn27.com/20261218/24206_5fa2416b/index.m3u8
 第12集,https://v.lzcdn27.com/20261225/24732_64b0be5d/index.m3u8
-
-最爱你的那十年,#genre#
-第01集,https://v.lzcdn27.com/20261225/24678_6628f638/index.m3u8
-第02集,https://v.lzcdn27.com/20261225/24679_e1bd8770/index.m3u8
 
 我拿什么奉献给你,#genre#
 第01集,https://v.lzcdn27.com/20261202/23076_dfbb6e8e/index.m3u8
@@ -836,20 +861,3 @@
 第22集,https://v.lzcdn27.com/20261207/23411_9481c9ae/index.m3u8
 第23集,https://v.lzcdn27.com/20261208/23457_80efcee8/index.m3u8
 第24集,https://v.lzcdn27.com/20261208/23458_e88e74b7/index.m3u8
-
-折金枝(AI漫剧),#genre#
-第01集,https://v.lfthirtytwo.com/20261206/13067_a6df8d31/index.m3u8
-第02集,https://v.lfthirtytwo.com/20261206/13064_ecde5a02/index.m3u8
-第03集,https://v.lfthirtytwo.com/20261206/13069_9b493317/index.m3u8
-第04集,https://v.lfthirtytwo.com/20261206/13065_6cb3f977/index.m3u8
-第05集,https://v.lfthirtytwo.com/20261206/13068_25f10deb/index.m3u8
-第06集,https://v.lfthirtytwo.com/20261206/13066_20f53f0f/index.m3u8
-第07集,https://v.lfthirtytwo.com/20261206/13071_a9ad7b99/index.m3u8
-第08集,https://v.lfthirtytwo.com/20261206/13070_239c76ed/index.m3u8
-第09集,https://v.lfthirtytwo.com/20261206/13072_072164d8/index.m3u8
-第10集,https://v.lfthirtytwo.com/20261206/13074_d65801d3/index.m3u8
-第11集,https://v.lfthirtytwo.com/20261206/13075_7ba31091/index.m3u8
-第12集,https://v.lfthirtytwo.com/20261206/13073_29959bc0/index.m3u8
-第13集,https://v.lfthirtytwo.com/20261206/13076_879aedcb/index.m3u8
-第14集,https://v.lfthirtytwo.com/20261206/13077_8e6bec08/index.m3u8
-第15集,https://v.lfthirtytwo.com/20261206/13078_66704216/index.m3u8
