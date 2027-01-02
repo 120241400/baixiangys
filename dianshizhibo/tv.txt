@@ -627,10 +627,6 @@ CECTV-4 国际健康,http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
 凤凰香港,https://gh-proxy.org/https://raw.githubusercontent.com/120241400/baixiangys/main/dianshizhibo/jiexi/fenghuang3.js
 凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 香港卫视,webview://https://hkstv.tv/live
-凤凰中文1,https://cc.123.rr.kg/163189/fhzw
-凤凰资讯1,https://cc.123.rr.kg/163189/fhzx
-凤凰香港1,https://cc.123.rr.kg/163189/fhhk
-翡翠台,https://cc.123.rr.kg/163189/fct
 无线新闻台,https://cc.123.rr.kg/163189/wxxwt
 无线新闻台,https://cc.123.rr.kg/163189/wxxw
 HOY TV,https://cc.123.rr.kg/163189/hoy
@@ -708,17 +704,3 @@ momo'tv,rtmp://f13h.mine.nu/sat/tv761
 倚天屠龙记,https://gh-proxy.org/https://raw.githubusercontent.com/120241400/baixiangys/main/dianshizhibo/jiexi/k-web/ku9/js/huya.js?id=21241819
 鸡毛飞上天,https://gh-proxy.org/https://raw.githubusercontent.com/120241400/baixiangys/main/dianshizhibo/jiexi/k-web/ku9/js/huya.js?id=29982664
 梦华录,https://gh-proxy.org/https://raw.githubusercontent.com/120241400/baixiangys/main/dianshizhibo/jiexi/k-web/ku9/js/huya.js?id=11336590
-
-音乐电台,#genre#
-清晨音乐台,https://lhttp-hw.qtfm.cn/live/4915/64k.mp3
-上海动感101,https://lhttp-hw.qtfm.cn/live/274/64k.mp3
-厦门音乐台,https://lhttp-hw.qtfm.cn/live/1739/64k.mp3
-动听音乐台,https://lhttp-hw.qtfm.cn/live/5022107/64k.mp3
-浙江音乐调频,https://lhttp-hw.qtfm.cn/live/4866/64k.mp3
-顺德音乐之声,https://lhttp-hw.qtfm.cn/live/20500150/64k.mp3
-音乐怀旧好声音,https://lhttp-hw.qtfm.cn/live/5021381/64k.mp3
-广西音乐台,https://lhttp-hw.qtfm.cn/live/4875/64k.mp3
-亚洲粤语台,https://lhttp-hw.qtfm.cn/live/15318569/64k.mp3
-烟台音乐频道,https://lhttp-hw.qtfm.cn/live/1683/64k.mp3
-两广之声音乐台,https://lhttp-hw.qtfm.cn/live/1683/64k.mp3
-河北音乐广播,https://lhttp-hw.qtfm.cn/live/1649/64k.mp3
